@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases (Local development)
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+
+# Static and Media files
+staticfiles/
+static/
+media/
+
+# Large log files
+*.log
