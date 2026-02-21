@@ -28,16 +28,12 @@ except:
     raise Exception("No secret key found in .env file")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-try:
-    DEBUG = config('DEBUG', default=False, cast=bool)
-except:
-    raise Exception("No debug key found in .env file")
+DEBUG = True
 
-try:
-    ALLOWED_HOSTS = config('ALLOWED_HOSTS', default=[], cast=list)
-except:
-    raise Exception("No allowed hosts found in .env file")
-
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+]
 
 # Application definition
 
