@@ -10,14 +10,19 @@ class StudentTestCase(LiveServerTestCase):
         """
         Test that a student can find solos
         """
-        self.fail("Incomplete test")
+        
 
         # Steve is a jazz student who would like to find more
         # examples of solos so he can improve his own
         # improvisation. He visits the home page of JMAD.
+        home_page = self.browser.get(self.live_server_url)
 
         # He knows he's in the right place because he can see
         # the name of the site in the heading.
+        brand_element = self.browser\
+            .find_element(By.CSS_SELECTOR, '.navbar-brand')
+        self.assertEqual('JMAD', brand_element.text)
+        self.fail("Incomplete test")
         
         # He sees the inputs of the search form, including
         # labels and placeholders.
